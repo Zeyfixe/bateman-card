@@ -1,32 +1,43 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#000000">
-<title>David Mora — Digital Card</title>
+<title>D. MORA — COCKPIT</title>
 <style>
-html,body{margin:0;min-height:100%;background:#000;color:#E8E4D8;-webkit-text-size-adjust:100%;font-family:Georgia,"Times New Roman",serif}
-*{box-sizing:border-box}
-body{min-height:100vh;min-height:568px;padding:22px 16px;display:table;width:100%;}
-.shell{display:table-cell;vertical-align:middle}
-.card{width:100%;max-width:460px;min-height:300px;margin:0 auto;border:1px solid #77736b;padding:22px 18px;position:relative;background:#000;box-shadow:inset 0 0 0 5px #000,inset 0 0 0 6px #292722;text-align:center;}
-.rule{height:1px;background:#39362f;margin:14px 0}
-.brand{font:10px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#aaa69b;text-align:left}
-.monogram{font:11px/1 Arial,sans-serif;letter-spacing:3px;color:#77736b}
-.identity{margin:42px 0 35px}
-h1{font-weight:normal;font-size:23px;letter-spacing:5px;margin:0 0 12px 5px;white-space:nowrap}
-.role{font:10px/1.6 Arial,sans-serif;letter-spacing:2px;color:#aaa69b;text-transform:uppercase}
-.links{font:13px/1.8 Arial,sans-serif;letter-spacing:.3px}
-a{color:#E8E4D8;text-decoration:none;border-bottom:1px solid #514e47;padding-bottom:3px;display:inline-block;margin:0 7px}
-.foot{font:9px/1.5 Arial,sans-serif;letter-spacing:2px;color:#77736b;margin-top:18px;text-transform:uppercase}
-@media screen and (max-width:350px){body{padding:14px 12px}.card{min-height:280px;padding:18px 12px}h1{font-size:20px;letter-spacing:4px}.identity{margin:38px 0 30px}.links{font-size:12px}a{margin-left:4px;margin-right:4px}}
+*{box-sizing:border-box;margin:0;padding:0}html,body{min-height:100%;background:#000;color:#E8E4D8;-webkit-text-size-adjust:100%;font-family:Menlo,Monaco,"Courier New",monospace}body{padding:16px;letter-spacing:.02em}.wrap{max-width:640px;margin:0 auto}.panel{border:1px solid #55534d;border-left:3px solid #E8E4D8;margin:0 0 16px;padding:14px;background:#000}.head{display:flex;justify-content:space-between;align-items:center}.brand{font-size:12px;letter-spacing:.32em}.clock{text-align:right;font-size:18px}.dim{color:#8c8981;font-size:10px;letter-spacing:.18em}.label{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;color:#8c8981;font-size:10px;letter-spacing:.15em;text-transform:uppercase;margin-bottom:12px}.status{border-top:1px solid #55534d;margin-top:12px;padding-top:10px;display:flex;justify-content:space-between;font-size:10px;letter-spacing:.14em}.big{font-size:28px;margin:8px 0}.row{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#aaa69b;margin-top:8px}.bar{height:5px;border:1px solid #77736b;margin:12px 0}.bar i{height:100%;display:block;background:#E8E4D8;width:0}.log{list-style:none;margin-top:12px}.log li{border-top:1px solid #292722;padding:8px 0;font-size:11px;display:flex;justify-content:space-between}.tasks{list-style:none}.tasks li{border-top:1px solid #292722;padding:9px 0;display:flex;gap:8px;align-items:center;font-size:12px}.tasks button,.controls button,button{background:#000;color:#E8E4D8;border:1px solid #55534d;padding:8px;font:inherit}.tasks span{flex:1}.small{font-size:10px;color:#aaa69b}input,textarea{width:100%;background:#000;color:#E8E4D8;border:1px solid #55534d;padding:10px;font:13px Menlo,Monaco,"Courier New",monospace}textarea{min-height:120px;resize:vertical}.controls{display:flex;gap:6px;margin-top:8px}.controls input{flex:1;min-width:0}.contact{text-align:center;border:1px solid #77736b;padding:18px 10px}.contact h2{font-size:18px;letter-spacing:.25em;font-weight:normal;margin:10px 0}.contact a{color:#E8E4D8;text-decoration:none;display:inline-block;padding:7px 4px;font-size:12px;word-break:break-word}.rule{border-top:1px solid #39362f;margin:10px 0}.quote{color:#8c8981;font-size:10px;letter-spacing:.12em;margin-top:12px}
+@media screen and (max-width:350px){body{padding:8px}.panel{padding:10px;margin-bottom:10px}.big{font-size:24px}.brand{letter-spacing:.18em}.clock{font-size:16px}.status{font-size:9px}.contact h2{font-size:16px}.contact a{font-size:11px}}
 </style>
 </head>
-<body><div class="shell"><main class="card">
-<div class="brand">D. Mora <span style="float:right">DM / 01</span></div><div class="rule"></div>
-<div class="identity"><div class="monogram">PERSONAL / PROFESSIONAL</div><h1>DAVID MORA</h1><div class="role">Apprentissage · 2027</div></div>
-<div class="rule"></div><div class="links"><a href="tel:+41782567895">+41 78 256 78 95</a><br><a href="mailto:david.mora.contact@gmail.com">david.mora.contact@gmail.com</a></div>
-<div class="foot">Discipline · Precision · Discretion</div>
-</main></div></body>
-</html>
+<body><main class="wrap">
+<header class="panel"><div class="head"><div><div class="brand">D. MORA // COCKPIT</div><div class="dim" id="today">ZURICH</div></div><div class="clock" id="clock">--:--:--</div></div><div class="status"><span>● ONLINE</span><span>DISCIPLINE</span><span>BCV // CHF</span></div></header>
+<section class="panel"><div class="label"><span>Countdown // Apprentissage</span><span>02.08.2027 — 08:00</span></div><div class="big" id="countdown">--</div><div class="row"><span>Connexion / début d’apprentissage</span><span id="remaining"></span></div></section>
+<section class="panel"><div class="label"><span>Épargne // BCV</span><span>Objectif 2'500 CHF</span></div><div class="big" id="balance">1'000 CHF</div><div class="bar"><i id="progress"></i></div><div class="row"><span id="ratio">0%</span><span id="left">Reste 1'500 CHF</span></div><div class="controls"><input id="amount" type="number" min="0" step="0.01" placeholder="Montant CHF"><input id="note" type="text" placeholder="Note"></div><div class="controls"><button type="button" data-amount="50">+50</button><button type="button" data-amount="100">+100</button><button type="button" data-amount="250">+250</button><button type="button" id="add">Ajouter</button></div><ul class="log" id="ledger"></ul></section>
+<section class="panel"><div class="label"><span>Tâches // Priorités</span><span id="taskCount">0</span></div><div class="controls"><input id="taskInput" type="text" placeholder="Nouvelle tâche"><select id="priority" style="background:#000;color:#E8E4D8;border:1px solid #55534d;font:11px Menlo,monospace"><option value="P1">P1 CRIT</option><option value="P2">P2 HIGH</option><option value="P3" selected>P3 NORM</option><option value="P4">P4 LOW</option></select><button type="button" id="taskAdd">+</button></div><ul class="tasks" id="tasks"></ul></section>
+<section class="panel"><div class="label"><span>Scratchpad // Autosave</span><span id="saved">LOCAL</span></div><textarea id="pad" placeholder="&gt; _" spellcheck="false"></textarea></section>
+<section class="panel"><div class="label"><span>Contact</span><span>DM / 01</span></div><div class="contact"><div class="dim">PERSONAL / PROFESSIONAL</div><h2>DAVID MORA</h2><div class="dim">APPRENTISSAGE · 2027</div><div class="rule"></div><a href="tel:+41782567895">+41 78 256 78 95</a><br><a href="mailto:david.mora.contact@gmail.com">david.mora.contact@gmail.com</a><div class="quote">DISCIPLINE · PRECISION · DISCRETION</div><div class="controls" style="justify-content:center"><button type="button" class="copy" data-copy="+41 78 256 78 95">Copy phone</button><button type="button" class="copy" data-copy="david.mora.contact@gmail.com">Copy email</button></div></div></section>
+</main>
+<script>
+(function(){
+'use strict';
+var goal=2500, base=1000, target=new Date('2027-08-02T08:00:00+02:00');
+function byId(id){return document.getElementById(id)}
+function read(key,fallback){try{var v=localStorage.getItem(key);return v===null?fallback:JSON.parse(v)}catch(e){return fallback}}
+function write(key,value){try{localStorage.setItem(key,JSON.stringify(value))}catch(e){}}
+function updateClock(){var now=new Date(),dateText='';try{dateText=new Intl.DateTimeFormat('fr-CH',{timeZone:'Europe/Zurich',weekday:'short',year:'numeric',month:'short',day:'2-digit'}).format(now)}catch(e){dateText=now.toDateString()}byId('clock').innerHTML=new Intl.DateTimeFormat('fr-CH',{timeZone:'Europe/Zurich',hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:false}).format(now);byId('today').innerHTML=dateText.toUpperCase()}
+function countdown(){var ms=target.getTime()-new Date().getTime(),d,h,m,s;if(ms<0){ms=0}d=Math.floor(ms/86400000);h=Math.floor(ms%86400000/3600000);m=Math.floor(ms%3600000/60000);s=Math.floor(ms%60000/1000);byId('countdown').innerHTML=d+'D  '+('0'+h).slice(-2)+':'+('0'+m).slice(-2)+':'+('0'+s).slice(-2);byId('remaining').innerHTML=d+' DAYS'}
+var ledger=read('dm.capital.v1',{balance:base,items:[]});if(typeof ledger!=='object'||!ledger){ledger={balance:base,items:[]}}if(typeof ledger.balance!=='number'){ledger.balance=base}if(!ledger.items){ledger.items=[]}
+function money(n){return Math.round(n*100)/100}
+function renderLedger(){var i,item,html='';for(i=ledger.items.length-1;i>=0;i--){item=ledger.items[i];html+='<li><span>'+String(item.note||'Deposit').replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</span><span>+'+money(item.amount)+' CHF</span></li>'}byId('ledger').innerHTML=html;byId('balance').innerHTML=money(ledger.balance).toLocaleString('fr-CH')+' CHF';var pct=Math.max(0,Math.min(100,(ledger.balance/goal)*100));byId('progress').style.width=pct+'%';byId('ratio').innerHTML=Math.round(pct)+'% // '+money(ledger.balance)+' / '+goal;byId('left').innerHTML='Reste '+money(Math.max(0,goal-ledger.balance))+' CHF'}
+byId('add').onclick=function(){var amt=parseFloat(byId('amount').value);if(!amt||amt<0){return}ledger.balance=money(ledger.balance+amt);ledger.items.push({amount:amt,note:byId('note').value,date:new Date().toISOString()});write('dm.capital.v1',ledger);byId('amount').value='';byId('note').value='';renderLedger()};
+var quick=document.querySelectorAll('[data-amount]'),qi;for(qi=0;qi<quick.length;qi++){quick[qi].onclick=function(){byId('amount').value=this.getAttribute('data-amount')}}renderLedger();
+var tasks=read('dm.tasks.v1',[]);if(!(tasks instanceof Array)){tasks=[]}
+function escapeText(v){return String(v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+function renderTasks(){var i,html='',t;for(i=0;i<tasks.length;i++){t=tasks[i];html+='<li><button type="button" class="toggle" data-index="'+i+'">'+(t.done?'✓':'○')+'</button><span style="'+(t.done?'text-decoration:line-through;color:#77736b':'')+'">'+escapeText(t.title)+' <b class="small">'+escapeText(t.priority)+'</b></span><button type="button" class="remove" data-index="'+i+'">×</button></li>'}byId('tasks').innerHTML=html;byId('taskCount').innerHTML=tasks.length+' ITEMS';var a=document.querySelectorAll('.toggle'),b=document.querySelectorAll('.remove'),j;for(j=0;j<a.length;j++){a[j].onclick=function(){var x=parseInt(this.getAttribute('data-index'),10);tasks[x].done=!tasks[x].done;write('dm.tasks.v1',tasks);renderTasks()}}for(j=0;j<b.length;j++){b[j].onclick=function(){tasks.splice(parseInt(this.getAttribute('data-index'),10),1);write('dm.tasks.v1',tasks);renderTasks()}}}
+byId('taskAdd').onclick=function(){var title=byId('taskInput').value.replace(/^\s+|\s+$/g,'');if(!title){return}tasks.push({title:title,priority:byId('priority').value,done:false});write('dm.tasks.v1',tasks);byId('taskInput').value='';renderTasks()};renderTasks();
+byId('pad').value=read('dm.pad.v1','');byId('pad').oninput=function(){write('dm.pad.v1',byId('pad').value);byId('saved').innerHTML='SAVED'};
+var copies=document.querySelectorAll('.copy'),ci;for(ci=0;ci<copies.length;ci++){copies[ci].onclick=function(){var text=this.getAttribute('data-copy');if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text)}else{var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();try{document.execCommand('copy')}catch(e){}document.body.removeChild(t)}this.innerHTML='COPIED'}}
+updateClock();countdown();setInterval(updateClock,1000);setInterval(countdown,1000);
+}());
+</script></body></html>
